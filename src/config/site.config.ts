@@ -135,8 +135,8 @@ export const siteConfig: SiteConfig = {
   // ---------------------------------------------------------------------------
   meta: {
     titleTemplate: '{{name}} | {{title}}',
-    defaultDescription: 'Professional resume and portfolio website',
-    keywords: ['resume', 'portfolio', 'developer', 'software engineer', 'web developer'],
+    defaultDescription: 'Versatile Full Stack Developer with extensive experience in building scalable web applications across gaming and fintech',
+    keywords: ['resume', 'full stack developer', 'web developer', 'react', 'nextjs', 'vue', 'typescript', 'javascript'],
     siteUrl: 'https://your-domain.com',
     locale: 'en',
   },
@@ -165,15 +165,15 @@ export const siteConfig: SiteConfig = {
   // Set to `true` to enable, `false` to disable
   // ---------------------------------------------------------------------------
   features: {
-    portfolio: true,
+    portfolio: false,
     contactForm: true,
     pdfDownload: true,
     printButton: true,
     skillBars: true,
     animatedTimeline: true,
-    certifications: true,
+    certifications: false,
     languages: true,
-    awards: true,
+    awards: false,
     smoothScroll: true,
     sideNav: true,
   },
@@ -187,8 +187,8 @@ export const siteConfig: SiteConfig = {
       { label: 'About', href: '#about', icon: 'User', enabled: true },
       { label: 'Experience', href: '#experience', icon: 'Briefcase', enabled: true },
       { label: 'Skills', href: '#skills', icon: 'Code', enabled: true },
-      { label: 'Education', href: '#education', icon: 'GraduationCap', enabled: true },
-      { label: 'Portfolio', href: '/portfolio', icon: 'Folder', enabled: true },
+      { label: 'Education', href: '#education', icon: 'GraduationCap', enabled: false },
+      { label: 'Portfolio', href: '/portfolio', icon: 'Folder', enabled: false },
       { label: 'Contact', href: '#contact', icon: 'Mail', enabled: true },
     ],
   },

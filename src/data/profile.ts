@@ -96,36 +96,33 @@ export const profile: Profile = {
   // -------------------------------------------------------------------------
   // BASIC INFO (Required)
   // -------------------------------------------------------------------------
-  name: 'Alex Johnson',
-  title: 'Senior Software Engineer',
-  photo: '/images/profile.jpg', // Set to '' to hide photo
-  email: 'alex.johnson@example.com',
-  location: 'San Francisco, CA',
+  name: 'Hadi Sajjadi',
+  title: 'Full Stack Developer',
+  photo: '', // Set to '' to hide photo
+  email: 'hsajjadi47@gmail.com',
+  location: 'Tehran, Iran',
 
   // -------------------------------------------------------------------------
   // CONTACT & SOCIAL (Optional - remove or set to undefined if not needed)
   // -------------------------------------------------------------------------
-  phone: '+1 (555) 123-4567',
-  website: 'https://alexjohnson.dev',
-  linkedin: 'https://linkedin.com/in/alexjohnson',
-  github: 'https://github.com/alexjohnson',
-  twitter: 'https://twitter.com/alexjohnson',
+  phone: '(+98)9190151423',
+  github: 'https://github.com/hadisajjadi',
 
   // -------------------------------------------------------------------------
   // PROFESSIONAL SUMMARY
   // Keep this concise: 2-4 sentences that capture who you are professionally
   // -------------------------------------------------------------------------
-  summary: `Results-driven software engineer with 8+ years of experience building scalable web applications. Passionate about clean code, performance optimization, and mentoring junior developers. Expert in React, TypeScript, and cloud architecture.`,
+  summary: `Versatile Full Stack Developer with extensive experience in building scalable web applications across gaming and fintech. Proven track record in developing real-time systems, payment processing solutions, and enterprise web applications. Specialized in backend development with a focus on creating robust, scalable architectures.`,
 
   // -------------------------------------------------------------------------
   // KEY HIGHLIGHTS
   // 3-5 achievement statements with metrics when possible
   // -------------------------------------------------------------------------
   highlights: [
-    'Led development of platform serving 1M+ users',
-    'Reduced page load time by 60%',
-    'Managed team of 5 engineers',
-    'Speaker at 3 tech conferences',
+    'Developed web-based game store and 3 game clients',
+    'Created insurance and payment processing applications',
+    'Built Android marketplace similar to Google Play',
+    'Designed interactive quiz game with AI-powered content generation',
   ],
 };
 

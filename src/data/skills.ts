@@ -85,14 +85,7 @@ export const skillCategories: string[] = [
   'Languages',    // Programming languages
   'Frontend',     // Frontend frameworks & libraries
   'Backend',      // Backend frameworks & technologies
-  'Databases',    // Database technologies
-  'Cloud',        // Cloud platforms & services
   'DevOps',       // DevOps tools & practices
-  // Add more categories here:
-  // 'Mobile',
-  // 'Design',
-  // 'Soft Skills',
-  // 'Other',
 ];
 
 /**
@@ -108,28 +101,22 @@ export const skills: Skill[] = [
   // PROGRAMMING LANGUAGES
   // ---------------------------------------------------------------------------
   {
-    name: 'TypeScript',
+    name: 'JavaScript',
     level: 95,
+    category: 'Languages',
+    yearsOfExperience: 7,
+  },
+  {
+    name: 'TypeScript',
+    level: 90,
     category: 'Languages',
     yearsOfExperience: 5,
   },
   {
-    name: 'JavaScript',
-    level: 95,
-    category: 'Languages',
-    yearsOfExperience: 8,
-  },
-  {
-    name: 'Python',
+    name: 'C#',
     level: 80,
     category: 'Languages',
     yearsOfExperience: 4,
-  },
-  {
-    name: 'Go',
-    level: 65,
-    category: 'Languages',
-    yearsOfExperience: 2,
   },
 
   // ---------------------------------------------------------------------------
@@ -148,105 +135,37 @@ export const skills: Skill[] = [
     yearsOfExperience: 4,
   },
   {
-    name: 'Tailwind CSS',
-    level: 90,
+    name: 'Vue',
+    level: 85,
     category: 'Frontend',
-    yearsOfExperience: 3,
-  },
-  {
-    name: 'Vue.js',
-    level: 70,
-    category: 'Frontend',
-    yearsOfExperience: 2,
+    yearsOfExperience: 4,
   },
 
   // ---------------------------------------------------------------------------
   // BACKEND
   // ---------------------------------------------------------------------------
   {
-    name: 'Node.js',
-    level: 90,
+    name: '.NET Core',
+    level: 80,
     category: 'Backend',
-    yearsOfExperience: 6,
+    yearsOfExperience: 4,
   },
   {
     name: 'Express',
-    level: 88,
+    level: 85,
     category: 'Backend',
     yearsOfExperience: 5,
   },
-  {
-    name: 'Django',
-    level: 75,
-    category: 'Backend',
-    yearsOfExperience: 3,
-  },
-  {
-    name: 'GraphQL',
-    level: 80,
-    category: 'Backend',
-    yearsOfExperience: 3,
-  },
 
   // ---------------------------------------------------------------------------
-  // DATABASES
+  // DEVOPS
   // ---------------------------------------------------------------------------
-  {
-    name: 'PostgreSQL',
-    level: 85,
-    category: 'Databases',
-    yearsOfExperience: 5,
-  },
-  {
-    name: 'MongoDB',
-    level: 80,
-    category: 'Databases',
-    yearsOfExperience: 4,
-  },
-  {
-    name: 'Redis',
-    level: 75,
-    category: 'Databases',
-    yearsOfExperience: 3,
-  },
-
-  // ---------------------------------------------------------------------------
-  // CLOUD & DEVOPS
-  // ---------------------------------------------------------------------------
-  {
-    name: 'AWS',
-    level: 85,
-    category: 'Cloud',
-    yearsOfExperience: 4,
-  },
   {
     name: 'Docker',
-    level: 85,
+    level: 80,
     category: 'DevOps',
-    yearsOfExperience: 4,
+    yearsOfExperience: 3,
   },
-  {
-    name: 'Kubernetes',
-    level: 70,
-    category: 'DevOps',
-    yearsOfExperience: 2,
-  },
-  {
-    name: 'CI/CD',
-    level: 85,
-    category: 'DevOps',
-    yearsOfExperience: 4,
-  },
-
-  // ---------------------------------------------------------------------------
-  // ADD MORE SKILLS HERE
-  // ---------------------------------------------------------------------------
-  // {
-  //   name: 'Your Skill',
-  //   level: 85,
-  //   category: 'Category Name',
-  //   yearsOfExperience: 3,
-  // },
 ];
 
 /**
@@ -257,11 +176,8 @@ export const skills: Skill[] = [
  * List the languages you speak and your proficiency level.
  */
 export const languages: Language[] = [
-  { name: 'English', level: 'Native' },
-  { name: 'Spanish', level: 'Professional' },
-  { name: 'French', level: 'Basic' },
-  // Add more languages here:
-  // { name: 'German', level: 'Intermediate' },
+  { name: 'Persian', level: 'Native' },
+  { name: 'English', level: 'Professional' },
 ];
 
 // =============================================================================

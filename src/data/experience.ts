@@ -121,30 +121,25 @@ export const experience: Experience[] = [
   // ---------------------------------------------------------------------------
   {
     id: 'exp-1',
-    title: 'Senior Software Engineer',
-    company: 'TechCorp Inc.',
-    // companyLogo: '/logos/techcorp.png',  // Uncomment and add logo if you have one
-    location: 'San Francisco, CA',
+    title: 'Front-End Developer',
+    company: 'Karizma Studio',
+    location: 'Iran',
     type: 'full-time',
-    startDate: '2022-01',
-    // endDate: undefined,  // Omit or undefined for current position
+    startDate: '2023-06',
     current: true,
     description:
-      'Lead development of customer-facing web applications and mentor junior developers.',
+      'Developing web-based gaming platforms and optimizing game clients for web platforms.',
     achievements: [
-      'Architected microservices platform handling 10M+ requests/day',
-      'Reduced deployment time by 80% through CI/CD improvements',
-      'Mentored 3 junior developers to mid-level positions',
-      'Led migration from monolith to microservices architecture',
+      'Developed web-based game store called Baziness',
+      'Developed clients for 3 games: "Tas o Takht", "Achmaz", "Mench"',
+      'Optimized games for WebGL platforms',
     ],
     technologies: [
       'React',
+      'Next.js',
       'TypeScript',
-      'Node.js',
-      'PostgreSQL',
-      'AWS',
-      'Docker',
-      'Kubernetes',
+      'WebGL',
+      'JavaScript',
     ],
   },
 
@@ -153,20 +148,20 @@ export const experience: Experience[] = [
   // ---------------------------------------------------------------------------
   {
     id: 'exp-2',
-    title: 'Software Engineer',
-    company: 'StartupXYZ',
-    location: 'San Francisco, CA',
+    title: 'Full Stack Developer',
+    company: 'Zeitoon Fintech Company',
+    location: 'Iran',
     type: 'full-time',
-    startDate: '2019-03',
-    endDate: '2021-12',
+    startDate: '2020-05',
+    endDate: '2021-06',
     current: false,
-    description: 'Full-stack development for a fast-growing SaaS platform.',
+    description: 'Developed fintech applications including insurance and payment processing systems.',
     achievements: [
-      'Built real-time collaboration features used by 50K+ users',
-      'Implemented automated testing reducing bugs by 40%',
-      'Optimized database queries improving response time by 60%',
+      'Created an insurance application similar to "Azki"',
+      'Created foreign payment website with multi-currency features',
+      'Created an Android marketplace similar to CafeBazaar and Google Play',
     ],
-    technologies: ['React', 'Python', 'Django', 'PostgreSQL', 'Redis', 'AWS'],
+    technologies: ['React', 'Vue', 'C#', '.NET Core', 'Express', 'Docker'],
   },
 
   // ---------------------------------------------------------------------------
@@ -174,44 +169,44 @@ export const experience: Experience[] = [
   // ---------------------------------------------------------------------------
   {
     id: 'exp-3',
-    title: 'Junior Developer',
-    company: 'WebAgency Co.',
-    location: 'Los Angeles, CA',
+    title: 'Front-End Developer',
+    company: 'Quiz of Kings',
+    location: 'Iran',
     type: 'full-time',
-    startDate: '2016-06',
-    endDate: '2019-02',
+    startDate: '2020-01',
+    endDate: '2020-05',
     current: false,
     description:
-      'Developed custom web solutions for various clients across different industries.',
+      'Designed and developed an interactive quiz game with AI-powered content generation.',
     achievements: [
-      'Delivered 20+ client projects on time and within budget',
-      'Introduced component-based architecture improving code reuse',
-      'Created internal tools saving 10 hours/week of manual work',
+      'Designed and developed an interactive quiz game from ground up, handling both backend and client',
+      'Created a content management system for quiz administrators to easily add, edit, and manage question banks',
+      'Used AI systems to create questions periodically',
     ],
-    technologies: ['JavaScript', 'React', 'PHP', 'MySQL', 'WordPress'],
+    technologies: ['JavaScript', 'React', 'Node.js', 'Express'],
   },
 
   // ---------------------------------------------------------------------------
-  // ADD MORE POSITIONS HERE
-  // Copy the template below and fill in your details
+  // EARLIEST POSITION
   // ---------------------------------------------------------------------------
-  // {
-  //   id: 'exp-4',
-  //   title: 'Your Job Title',
-  //   company: 'Company Name',
-  //   companyLogo: '/logos/company.png',  // Optional
-  //   location: 'City, Country',
-  //   type: 'full-time',
-  //   startDate: 'YYYY-MM',
-  //   endDate: 'YYYY-MM',  // Remove for current position
-  //   current: false,
-  //   description: 'Brief description of your role and responsibilities.',
-  //   achievements: [
-  //     'Achievement with metrics...',
-  //     'Another achievement...',
-  //   ],
-  //   technologies: ['Tech1', 'Tech2', 'Tech3'],
-  // },
+  {
+    id: 'exp-4',
+    title: 'Web Developer',
+    company: 'Sadra System Hooshmand',
+    location: 'Iran',
+    type: 'full-time',
+    startDate: '2017-01',
+    endDate: '2020-03',
+    current: false,
+    description: 'Developed bespoke web applications for various clients from concept to deployment.',
+    achievements: [
+      'Developed a suite of bespoke web applications for various clients, from concept to deployment',
+      'Led the full-stack development of high-traffic e-commerce platforms, optimizing for performance and user experience',
+      'Managed project lifecycles for multiple contractual projects, ensuring timely delivery and stakeholder satisfaction',
+      'Integrated diverse APIs and third-party services to extend functionality and create seamless user interactions',
+    ],
+    technologies: ['JavaScript', 'React', 'Vue', 'Node.js', 'PHP', 'MySQL'],
+  },
 ];
 
 // =============================================================================
