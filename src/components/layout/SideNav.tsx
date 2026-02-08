@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { User, Briefcase, Code, GraduationCap, Folder, Mail } from 'lucide-react';
+import { User, Briefcase, Code, GraduationCap, Mail } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const navItems = [
@@ -9,7 +9,6 @@ const navItems = [
   { href: '/#experience', label: 'Experience', icon: Briefcase },
   { href: '/#skills', label: 'Skills', icon: Code },
   { href: '/#education', label: 'Education', icon: GraduationCap },
-  { href: '/portfolio', label: 'Portfolio', icon: Folder },
   { href: '/#contact', label: 'Contact', icon: Mail },
 ];
 

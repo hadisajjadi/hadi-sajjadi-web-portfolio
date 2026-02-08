@@ -148,6 +148,7 @@ export const experience: Experience[] = [
       'WebSockets',
       'AI/LLM',
     ],
+    companyLogo: '/images/Logo Karizma.png',
   },
 
   // ---------------------------------------------------------------------------
@@ -174,6 +175,7 @@ export const experience: Experience[] = [
       'Optimized database queries and implemented caching strategies, improving application response time by 50%',
     ],
     technologies: ['React', 'Vue', 'C#', '.NET Core', 'Express', 'Docker', 'Microservices', 'PostgreSQL', 'Redis'],
+    companyLogo: '/images/zeitoon.png',
   },
 
   // ---------------------------------------------------------------------------
@@ -184,7 +186,7 @@ export const experience: Experience[] = [
     title: 'Front-End Developer',
     company: 'Quiz of Kings',
     location: 'Iran',
-    type: 'full-time',
+    type: 'contract',
     startDate: '2020-01',
     endDate: '2020-05',
     current: false,
@@ -196,6 +198,7 @@ export const experience: Experience[] = [
       'Used AI systems to create questions periodically',
     ],
     technologies: ['JavaScript', 'React', 'Node.js', 'Express'],
+    companyLogo: '/images/quiz.png',
   },
 
   // ---------------------------------------------------------------------------
@@ -239,12 +242,12 @@ export function getTotalYearsOfExperience(): number {
   const latestEnd = sortedByDate.some((exp) => exp.current)
     ? new Date()
     : new Date(
-        Math.max(
-          ...sortedByDate.map((exp) =>
-            exp.endDate ? new Date(exp.endDate).getTime() : 0
-          )
+      Math.max(
+        ...sortedByDate.map((exp) =>
+          exp.endDate ? new Date(exp.endDate).getTime() : 0
         )
-      );
+      )
+    );
 
   const years = Math.floor(
     (latestEnd.getTime() - earliestStart.getTime()) / (1000 * 60 * 60 * 24 * 365)

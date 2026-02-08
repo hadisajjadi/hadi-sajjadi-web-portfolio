@@ -123,7 +123,7 @@ export const profile: Profile = {
     'Developed web-based game store and 3 game clients',
     'Created insurance and payment processing applications',
     'Built Android marketplace similar to Google Play',
-    'Designed interactive quiz game with AI-powered content generation',
+    'Designed interactive AI-powered content generation',
   ],
 };
 
