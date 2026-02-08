@@ -12,7 +12,6 @@ const navItems = [
   { href: '/#experience', label: 'Experience' },
   { href: '/#skills', label: 'Skills' },
   { href: '/#education', label: 'Education' },
-  { href: '/portfolio', label: 'Portfolio' },
   { href: '/#contact', label: 'Contact' },
 ];
 
@@ -39,10 +38,6 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <Button href="/print" size="sm">
-              <Download className="w-4 h-4 mr-2" />
-              Resume
-            </Button>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -73,12 +68,6 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <div className="px-4 pt-2">
-              <Button href="/print" size="sm" className="w-full">
-                <Download className="w-4 h-4 mr-2" />
-                Download Resume
-              </Button>
-            </div>
           </nav>
         </div>
       </div>

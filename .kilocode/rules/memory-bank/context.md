@@ -21,6 +21,8 @@ The template has been fully customized with Hadi's professional information incl
 - [x] Centralized configuration in site.config.ts
 - [x] Memory bank migrated to .kilocode/rules/memory-bank/
 - [x] Customized with Hadi Sajjadi's professional data (2026-02-07)
+- [x] Removed certifications section from the main page when empty
+- [x] Removed portfolio link and download resume button from the header
 
 ## Components Implemented
 
@@ -45,7 +47,7 @@ The template is complete. The focus now is on:
 1. Helping users customize content for their specific background
 2. Adjusting colors/branding as needed
 3. Toggling features on/off based on user needs
-4. Adding portfolio projects
+4. Adding portfolio projects (if enabled)
 
 ## Quick Customization Guide
 
@@ -98,5 +100,6 @@ Edit `src/config/site.config.ts` → `features`:
 
 | Date | Activity |
 |------|----------|
+| 2026-02-08 | Removed certifications header, portfolio header link, and resume download button |
 | 2026-02-07 | Customized resume with Hadi Sajjadi's professional data |
 | 2026-01-22 | Memory bank updated to match .kilocode standard structure |
