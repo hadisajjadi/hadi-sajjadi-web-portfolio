@@ -85,6 +85,7 @@ export const skillCategories: string[] = [
   'Languages',    // Programming languages
   'Frontend',     // Frontend frameworks & libraries
   'Backend',      // Backend frameworks & technologies
+  'Databases',    // Database systems
   'DevOps',       // DevOps tools & practices
   'AI',           // AI & Machine Learning tools
 ];
@@ -168,6 +169,40 @@ export const skills: Skill[] = [
     level: 70,
     category: 'Backend',
     yearsOfExperience: 2,
+  },
+
+  // ---------------------------------------------------------------------------
+  // DATABASES
+  // ---------------------------------------------------------------------------
+  {
+    name: 'PostgreSQL',
+    level: 85,
+    category: 'Databases',
+    yearsOfExperience: 5,
+  },
+  {
+    name: 'MySQL',
+    level: 80,
+    category: 'Databases',
+    yearsOfExperience: 4,
+  },
+  {
+    name: 'MongoDB',
+    level: 75,
+    category: 'Databases',
+    yearsOfExperience: 3,
+  },
+  {
+    name: 'CockroachDB',
+    level: 65,
+    category: 'Databases',
+    yearsOfExperience: 1,
+  },
+  {
+    name: 'Convex',
+    level: 60,
+    category: 'Databases',
+    yearsOfExperience: 1,
   },
 
   // ---------------------------------------------------------------------------

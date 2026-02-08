@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Mail, Phone, MapPin, Globe } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 import { profile } from '@/data/profile';
 import { SocialLinks } from '@/components/contact/SocialLinks';
 
@@ -48,15 +48,6 @@ export function ProfileHeader() {
             <MapPin className="w-4 h-4" />
             {profile.location}
           </span>
-          <a
-            href={profile.website}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1.5 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-          >
-            <Globe className="w-4 h-4" />
-            Portfolio
-          </a>
         </div>
 
         {/* Actions */}
