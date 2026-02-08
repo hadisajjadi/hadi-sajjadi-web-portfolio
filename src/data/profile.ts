@@ -107,6 +107,7 @@ export const profile: Profile = {
   // -------------------------------------------------------------------------
   phone: '(+98)9190151423',
   github: 'https://github.com/hadisajjadi',
+  linkedin: 'https://linkedin.com/in/hadisajjadi',
 
   // -------------------------------------------------------------------------
   // PROFESSIONAL SUMMARY

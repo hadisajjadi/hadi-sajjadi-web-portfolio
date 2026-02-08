@@ -86,6 +86,7 @@ export const skillCategories: string[] = [
   'Frontend',     // Frontend frameworks & libraries
   'Backend',      // Backend frameworks & technologies
   'DevOps',       // DevOps tools & practices
+  'AI',           // AI & Machine Learning tools
 ];
 
 /**
@@ -117,6 +118,12 @@ export const skills: Skill[] = [
     level: 80,
     category: 'Languages',
     yearsOfExperience: 4,
+  },
+  {
+    name: 'Python',
+    level: 75,
+    category: 'Languages',
+    yearsOfExperience: 3,
   },
 
   // ---------------------------------------------------------------------------
@@ -156,6 +163,12 @@ export const skills: Skill[] = [
     category: 'Backend',
     yearsOfExperience: 5,
   },
+  {
+    name: 'Django',
+    level: 70,
+    category: 'Backend',
+    yearsOfExperience: 2,
+  },
 
   // ---------------------------------------------------------------------------
   // DEVOPS
@@ -165,6 +178,34 @@ export const skills: Skill[] = [
     level: 80,
     category: 'DevOps',
     yearsOfExperience: 3,
+  },
+  {
+    name: 'Ansible',
+    level: 65,
+    category: 'DevOps',
+    yearsOfExperience: 2,
+  },
+
+  // ---------------------------------------------------------------------------
+  // AI & MACHINE LEARNING
+  // ---------------------------------------------------------------------------
+  {
+    name: 'LLM',
+    level: 75,
+    category: 'AI',
+    yearsOfExperience: 2,
+  },
+  {
+    name: 'n8n',
+    level: 70,
+    category: 'AI',
+    yearsOfExperience: 1,
+  },
+  {
+    name: 'CrewAI',
+    level: 65,
+    category: 'AI',
+    yearsOfExperience: 1,
   },
 ];
 

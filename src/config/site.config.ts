@@ -167,8 +167,8 @@ export const siteConfig: SiteConfig = {
   features: {
     portfolio: false,
     contactForm: true,
-    pdfDownload: true,
-    printButton: true,
+    pdfDownload: false,
+    printButton: false,
     skillBars: true,
     animatedTimeline: true,
     certifications: false,
@@ -214,7 +214,7 @@ export const siteConfig: SiteConfig = {
       name: 'Twitter',
       icon: 'Twitter',
       urlPattern: 'https://twitter.com/{{username}}',
-      enabled: true,
+      enabled: false,
     },
     instagram: {
       name: 'Instagram',

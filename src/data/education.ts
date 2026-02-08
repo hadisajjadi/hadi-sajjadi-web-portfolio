@@ -160,8 +160,8 @@ export const education: Education[] = [
     field: 'Software Engineering in Computer Science',
     school: 'University of Applied Science and Technology',
     location: 'Iran',
-    startYear: 2015, // Estimated - adjust if you know the actual year
-    endYear: 2017,   // Estimated - adjust if you know the actual year
+    startYear: 0,
+    endYear: 0,
   },
 ];
 

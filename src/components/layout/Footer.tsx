@@ -1,19 +1,16 @@
 import Link from 'next/link';
-import { Github, Linkedin, Twitter, Mail, Heart } from 'lucide-react';
+import { Github, Linkedin, Mail, Heart } from 'lucide-react';
 import { profile } from '@/data/profile';
 
 const socialLinks = [
   { href: profile.github, icon: Github, label: 'GitHub' },
   { href: profile.linkedin, icon: Linkedin, label: 'LinkedIn' },
-  { href: profile.twitter, icon: Twitter, label: 'Twitter' },
   { href: `mailto:${profile.email}`, icon: Mail, label: 'Email' },
-];
+].filter(link => link.href);
 
 const footerLinks = [
   { href: '/', label: 'Home' },
-  { href: '/portfolio', label: 'Portfolio' },
   { href: '/#contact', label: 'Contact' },
-  { href: '/print', label: 'Print Version' },
 ];
 
 export function Footer() {
