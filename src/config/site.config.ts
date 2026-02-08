@@ -187,7 +187,7 @@ export const siteConfig: SiteConfig = {
       { label: 'About', href: '#about', icon: 'User', enabled: true },
       { label: 'Experience', href: '#experience', icon: 'Briefcase', enabled: true },
       { label: 'Skills', href: '#skills', icon: 'Code', enabled: true },
-      { label: 'Education', href: '#education', icon: 'GraduationCap', enabled: false },
+      { label: 'Education', href: '#education', icon: 'GraduationCap', enabled: true },
       { label: 'Portfolio', href: '/portfolio', icon: 'Folder', enabled: false },
       { label: 'Contact', href: '#contact', icon: 'Mail', enabled: true },
     ],

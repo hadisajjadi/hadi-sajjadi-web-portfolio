@@ -154,8 +154,15 @@ export interface Award {
  * List in reverse chronological order (most recent first).
  */
 export const education: Education[] = [
-  // No education information provided
-  // Add your education entries here when available
+  {
+    id: 'edu-1',
+    degree: 'Associate Degree',
+    field: 'Software Engineering in Computer Science',
+    school: 'University of Applied Science and Technology',
+    location: 'Iran',
+    startYear: 2015, // Estimated - adjust if you know the actual year
+    endYear: 2017,   // Estimated - adjust if you know the actual year
+  },
 ];
 
 /**

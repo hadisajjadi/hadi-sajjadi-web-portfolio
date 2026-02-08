@@ -1,7 +1,6 @@
 import Image from 'next/image';
-import { Mail, Phone, MapPin, Globe, Download } from 'lucide-react';
+import { Mail, Phone, MapPin, Globe } from 'lucide-react';
 import { profile } from '@/data/profile';
-import { Button } from '@/components/ui';
 import { SocialLinks } from '@/components/contact/SocialLinks';
 
 export function ProfileHeader() {
@@ -9,18 +8,19 @@ export function ProfileHeader() {
     <header className="flex flex-col md:flex-row items-center gap-8 mb-12">
       {/* Profile Photo */}
       <div className="relative w-40 h-40 rounded-full overflow-hidden border-4 border-blue-600 shadow-lg flex-shrink-0 bg-gray-200 dark:bg-gray-700">
-        <div className="w-full h-full flex items-center justify-center text-4xl font-bold text-gray-400 dark:text-gray-500">
-          {profile.name.split(' ').map(n => n[0]).join('')}
-        </div>
-        {/* Uncomment when you have a profile image:
-        <Image
-          src={profile.photo}
-          alt={profile.name}
-          fill
-          className="object-cover"
-          priority
-        />
-        */}
+        {profile.photo ? (
+          <Image
+            src={profile.photo}
+            alt={profile.name}
+            fill
+            className="object-cover"
+            priority
+          />
+        ) : (
+          <div className="w-full h-full flex items-center justify-center text-4xl font-bold text-gray-400 dark:text-gray-500">
+            {profile.name.split(' ').map(n => n[0]).join('')}
+          </div>
+        )}
       </div>
 
       <div className="flex-1 text-center md:text-left">
@@ -62,10 +62,6 @@ export function ProfileHeader() {
         {/* Actions */}
         <div className="flex flex-wrap gap-4 justify-center md:justify-start">
           <SocialLinks />
-          <Button href="/print">
-            <Download className="w-4 h-4 mr-2" />
-            View Resume
-          </Button>
         </div>
       </div>
     </header>

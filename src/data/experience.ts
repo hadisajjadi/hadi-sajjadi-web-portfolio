@@ -121,18 +121,20 @@ export const experience: Experience[] = [
   // ---------------------------------------------------------------------------
   {
     id: 'exp-1',
-    title: 'Front-End Developer',
+    title: 'Full Stack Developer',
     company: 'Karizma Studio',
     location: 'Iran',
     type: 'full-time',
     startDate: '2023-06',
     current: true,
     description:
-      'Developing web-based gaming platforms and optimizing game clients for web platforms.',
+      'Developing web-based gaming platforms, internal tools, and optimizing game clients for web platforms.',
     achievements: [
       'Developed web-based game store called Baziness',
       'Developed clients for 3 games: "Tas o Takht", "Achmaz", "Mench"',
       'Optimized games for WebGL platforms',
+      'Created internal tools, admin panels, and dashboards for game management and analytics',
+      'Utilized AI systems to generate dynamic content for users and offload manual work',
     ],
     technologies: [
       'React',

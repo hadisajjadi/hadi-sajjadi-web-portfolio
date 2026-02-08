@@ -98,7 +98,7 @@ export const profile: Profile = {
   // -------------------------------------------------------------------------
   name: 'Hadi Sajjadi',
   title: 'Full Stack Developer',
-  photo: '', // Set to '' to hide photo
+  photo: '/images/profile.jpg', // Profile photo
   email: 'hsajjadi47@gmail.com',
   location: 'Tehran, Iran',
 
